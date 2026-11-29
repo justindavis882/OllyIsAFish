@@ -675,6 +675,25 @@
             border-color: rgba(163, 230, 53, 0.45);
             color: var(--accent-lime);
         }
+        
+        .buyBtn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.35rem 0.65rem;
+            border-radius: 8px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            background: rgba(59, 130, 246, 0.14);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            transition: background var(--transition), border-color var(--transition), color var(--transition);
+        }
+
+        .buyBtn:hover {
+            background: rgba(59, 130, 246, 0.24);
+            border-color: var(--accent-blue-light);
+        }
 
         /* =========================================================
            5. MINIMAL FOOTER
@@ -827,6 +846,7 @@
             <p class="page-subtitle">
                 Want to test American-made Rada Cutlery in person with friends, family, or coworkers—or host an online catalog party? Send your details below and I will reach out to lock in a date.
             </p>
+            <a href="HTTPS://store.ollyisafish.com" class="buyBtn">Or Buy Direct From Me</a>
         </header>
 
         <!-- =========================================================
